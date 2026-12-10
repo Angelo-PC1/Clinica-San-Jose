@@ -1,0 +1,27 @@
+# Dependencias y compilados (Node / Angular / React)
+node_modules/
+dist/
+build/
+.angular/
+
+# Compilados y dependencias (Java / Spring Boot / Maven)
+target/
+.mvn/
+*.jar
+*.war
+
+# Entornos virtuales (Python)
+venv/
+.venv/
+__pycache__/
+
+# Archivos de configuración privada y contraseñas
+.env
+.env.local
+application-local.properties
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
